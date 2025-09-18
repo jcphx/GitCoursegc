@@ -1,1 +1,1 @@
-staged 
+staged - a sample file
